@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100%;
+    
+    background: linear-gradient(  45deg , rgb(249, 245, 245), rgb(243, 154, 216), rgb(234, 175, 246), rgb(195, 245, 242));
+}
+#nav{
+    height: 50px;
+    width: 100%;
+    background:linear-gradient(to right ,rgb(225, 184, 126),rgb(254, 161, 177));
+    padding: 30px;
+    margin: 20px;
+}
+#nav {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+}
+
+
+#nav a:nth-child(-n+4) {
+    padding: 10px;   
+    text-decoration: none;
+    color: #333;
+    font-weight: normal;
+}
+
+
+#nav a:nth-last-child(2) {
+    margin-left: auto;    
+    font-weight: bold;
+    text-decoration: underline;
+    color: #000;
+}
+
+#nav a:nth-last-child(1) {
+    font-weight: bold;
+    text-decoration: underline;
+    color: #000;
+    margin-left: 10px;    
+}
+
+#box{
+    height: 80%;
+    width: 100%;
+    margin-right: 10px;
+    display: flex;
+    gap:10px
+
+}
+#box h1{
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    font-size: 9rem;
+    font-weight: 900;
+    color: rgba(251, 3, 156, 0.514);
+    z-index: 1;
+}
+#box .left{
+    
+    flex: 1;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+}
+#box .left video{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    
+    background-size: auto;
+}
+.leftbox {
+    position: absolute;
+    width: 270px;
+    top: 59%;
+    left: 2%;
+    font-size: 20px;
+    font-weight: 10;
+    background: rgba(255,255,255,0.8);
+    color: rgb(100, 47, 95);
+    z-index: 1;
+    border-radius: 10px;
+}
+.leftbox h3 {
+    color: rgb(115, 36, 110);
+}
+.leftbox p {
+    color: rgb(66, 63, 66);
+}.leftbox h4 {
+    color: rgb(115, 36, 110);
+}
+
+#box .right{
+
+    flex: 1; 
+    background-image: url(https://media.istockphoto.com/id/1444574372/photo/fruit-moisturizer.jpg?s=612x612&w=0&k=20&c=ifNdPvk_2S0vVRlKgOZyqSBldzgpQhAcu-WthRL_Ea4=);
+    background-size: cover;
+    border-radius: 10px;
+}
+
+
+.rightbox {
+    position: absolute;   
+    bottom: 97px;        
+    right: 15px;          
+    width: 290px;
+    font-size: 20px;
+    font-weight: 10;
+    color: rgb(115, 36, 110);
+    z-index: 1;
+    padding: 10px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.rightbox p{
+    color: rgb(66, 63, 66);
+}
+
+#footer {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to right, rgb(225, 184, 126), rgb(254, 161, 177));
+    display: flex;
+    justify-content: space-between; /* left, center, right align */
+    align-items: flex-end;           /* bottom align for h3 */
+    padding: 20px;                 /* left-right padding */
+    box-sizing: border-box;
+    color: white;
+    position: relative;
+}
+
+#footer h4.left {
+    margin: 10px;
+    font-size: 20px;
+}
+
+#footer p.center {
+    margin: 0;
+    font-size: 16px;
+    align-self: center;  /* vertical center */
+}
+
+#footer h3.right {
+    margin: 0;
+    font-size: 18px;
+    padding-bottom: 5px;  /* bottom gap */
+}
+
